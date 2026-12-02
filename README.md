@@ -10,6 +10,8 @@
 [![Contributors](https://img.shields.io/github/contributors/nekoman-hq/neko-ui?style=flat-square)](https://github.com/nekoman-hq/neko-ui/graphs/contributors)
 [![Storybook](https://img.shields.io/badge/storybook-react--native-ff4785?style=flat-square)](#)
 
+> NOTICE: This repository is archived and now read-only. There is no plan on continuing this project any time soon.
+
 ## ✨ Overview
 
 **Neko UI** is a reusable **React Native component library** focused on composability, theming, and developer experience.
